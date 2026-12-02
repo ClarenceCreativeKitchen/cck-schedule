@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T12:07:13.700311+00:00",
+  "fetchedAt": "2026-12-02T12:08:15.795797+00:00",
   "windowStart": "2026-12-01T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -10,8 +10,8 @@
     {
       "title": "Delgato\u2019s Dozens",
       "space": "Kitchen B",
-      "startMs": 1796216400000,
-      "endMs": 1796232600000,
+      "startMs": 1796225400000,
+      "endMs": 1796241600000,
       "color": "#3498DB"
     },
     {
