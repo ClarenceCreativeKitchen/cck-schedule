@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T09:23:29.541162+00:00",
+  "fetchedAt": "2026-12-03T09:24:22.195949+00:00",
   "windowStart": "2026-12-02T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -19,6 +19,27 @@
       "space": "Kitchen B",
       "startMs": 1796302800000,
       "endMs": 1796313600000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "7 Beanz LLC",
+      "space": "Kitchen B",
+      "startMs": 1796392800000,
+      "endMs": 1796421600000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Olive And Grove WNY Inc.",
+      "space": "Kitchen B",
+      "startMs": 1796425200000,
+      "endMs": 1796432400000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Tanya\u2019s Banana Bread LLC",
+      "space": "Kitchen B",
+      "startMs": 1796432400000,
+      "endMs": 1796443200000,
       "color": "#3498DB"
     }
   ]
