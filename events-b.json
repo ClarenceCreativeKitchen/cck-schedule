@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T01:20:22.965221+00:00",
+  "fetchedAt": "2026-12-03T01:21:11.656017+00:00",
   "windowStart": "2026-12-01T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -33,6 +33,13 @@
       "space": "Kitchen B",
       "startMs": 1796425200000,
       "endMs": 1796432400000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Tanya\u2019s Banana Bread LLC",
+      "space": "Kitchen B",
+      "startMs": 1796432400000,
+      "endMs": 1796443200000,
       "color": "#3498DB"
     }
   ]
