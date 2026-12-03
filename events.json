@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T17:10:24.011080+00:00",
+  "fetchedAt": "2026-12-03T17:11:30.684494+00:00",
   "windowStart": "2026-12-02T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -18,20 +18,6 @@
       "space": "Kitchen A",
       "startMs": 1796317200000,
       "endMs": 1796324400000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "GLCR",
-      "space": "Kitchen A",
-      "startMs": 1796382000000,
-      "endMs": 1796403600000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "Sabor Criollo y mas",
-      "space": "Kitchen A",
-      "startMs": 1796403600000,
-      "endMs": 1796425200000,
       "color": "#A45EBF"
     },
     {
