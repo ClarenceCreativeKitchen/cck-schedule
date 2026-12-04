@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-04T21:48:15.197358+00:00",
+    "type": "added",
+    "description": "Booking added: hold for Coffee \u2014 Kitchen B (Fri Dec 04 5:00 PM \u2013 Fri Dec 04 7:00 PM)",
+    "event": {
+      "title": "hold for Coffee",
+      "space": "Kitchen B",
+      "startMs": 1796421600000,
+      "endMs": 1796428800000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-04T21:47:17.978856+00:00",
     "type": "removed",
     "description": "Booking removed: Olive And Grove WNY Inc. \u2014 Kitchen B (Fri Dec 04 6:00 PM \u2013 Fri Dec 04 8:00 PM)",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T21:47:17.978856+00:00",
+  "fetchedAt": "2026-12-04T21:48:15.197358+00:00",
   "windowStart": "2026-12-03T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -26,6 +26,13 @@
       "space": "Kitchen B",
       "startMs": 1796392800000,
       "endMs": 1796421600000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "hold for Coffee",
+      "space": "Kitchen B",
+      "startMs": 1796421600000,
+      "endMs": 1796428800000,
       "color": "#3498DB"
     },
     {
