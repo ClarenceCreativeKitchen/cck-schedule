@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-04T21:59:15.153951+00:00",
+    "type": "added",
+    "description": "Booking added: Chiqi Foods LLC (Sun Dec 06 1:00 PM \u2013 Sun Dec 06 3:00 PM)",
+    "event": {
+      "title": "Chiqi Foods LLC",
+      "space": "Kitchen A",
+      "startMs": 1796580000000,
+      "endMs": 1796587200000,
+      "color": "#A45EBF"
+    }
+  },
+  {
     "time": "2026-11-27T15:41:14.597456+00:00",
     "type": "removed",
     "description": "Booking removed: BTBW (Fri Nov 27 12:00 PM \u2013 Fri Nov 27 4:00 PM)",
@@ -2384,18 +2396,6 @@
       "space": "Primary Kitchen",
       "startMs": 1784552400000,
       "endMs": 1784566800000,
-      "color": "#A45EBF"
-    }
-  },
-  {
-    "time": "2026-07-19T13:49:10.532828+00:00",
-    "type": "added",
-    "description": "Booking added: Natalies Tamales (Thu Jul 23 2:00 PM \u2013 Thu Jul 23 5:00 PM)",
-    "event": {
-      "title": "Natalies Tamales",
-      "space": "Primary Kitchen",
-      "startMs": 1784829600000,
-      "endMs": 1784840400000,
       "color": "#A45EBF"
     }
   }
