@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-04T21:47:17.978856+00:00",
+    "type": "removed",
+    "description": "Booking removed: Olive And Grove WNY Inc. \u2014 Kitchen B (Fri Dec 04 6:00 PM \u2013 Fri Dec 04 8:00 PM)",
+    "event": {
+      "title": "Olive And Grove WNY Inc.",
+      "space": "Kitchen B",
+      "startMs": 1796425200000,
+      "endMs": 1796432400000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-04T12:49:13.567722+00:00",
     "type": "added",
     "description": "Booking added: Delgato\u2019s Dozens \u2014 Kitchen B (Fri Dec 04 8:00 AM \u2013 Fri Dec 04 9:00 AM)",
