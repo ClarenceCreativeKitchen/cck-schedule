@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T11:42:25.720868+00:00",
+  "fetchedAt": "2026-12-05T11:43:20.480817+00:00",
   "windowStart": "2026-12-04T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -40,6 +40,20 @@
       "space": "Kitchen B",
       "startMs": 1796479200000,
       "endMs": 1796533200000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Harroz Foods",
+      "space": "Kitchen B",
+      "startMs": 1796533200000,
+      "endMs": 1796565600000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Harroz Foods",
+      "space": "Kitchen B",
+      "startMs": 1796565600000,
+      "endMs": 1796617800000,
       "color": "#3498DB"
     },
     {
