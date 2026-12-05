@@ -1,18 +1,11 @@
 {
-  "fetchedAt": "2026-12-05T04:59:11.293990+00:00",
-  "windowStart": "2026-12-03T00:00:00-05:00",
+  "fetchedAt": "2026-12-05T05:00:17.700643+00:00",
+  "windowStart": "2026-12-04T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
-    {
-      "title": "Natalies Tamales",
-      "space": "Kitchen A",
-      "startMs": 1796317200000,
-      "endMs": 1796324400000,
-      "color": "#A45EBF"
-    },
     {
       "title": "GLCR",
       "space": "Kitchen A",
