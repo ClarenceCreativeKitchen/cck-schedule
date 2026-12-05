@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-05T06:47:19.216139+00:00",
+    "type": "added",
+    "description": "Booking added: Harroz Foods \u2014 Kitchen B (Sun Dec 06 9:00 AM \u2013 Sun Dec 06 11:30 PM)",
+    "event": {
+      "title": "Harroz Foods",
+      "space": "Kitchen B",
+      "startMs": 1796565600000,
+      "endMs": 1796617800000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-04T21:48:15.197358+00:00",
     "type": "added",
     "description": "Booking added: hold for Coffee \u2014 Kitchen B (Fri Dec 04 5:00 PM \u2013 Fri Dec 04 7:00 PM)",
