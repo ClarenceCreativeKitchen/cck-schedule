@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T19:21:10.394569+00:00",
+  "fetchedAt": "2026-12-05T19:22:13.497349+00:00",
   "windowStart": "2026-12-04T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -38,7 +38,7 @@
     {
       "title": "Harroz Foods",
       "space": "Kitchen B",
-      "startMs": 1796479200000,
+      "startMs": 1796488200000,
       "endMs": 1796533200000,
       "color": "#3498DB"
     },

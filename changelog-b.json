@@ -1,5 +1,29 @@
 [
   {
+    "time": "2026-12-05T19:22:13.497349+00:00",
+    "type": "added",
+    "description": "Booking added: Harroz Foods \u2014 Kitchen B (Sat Dec 05 11:30 AM \u2013 Sun Dec 06 12:00 AM)",
+    "event": {
+      "title": "Harroz Foods",
+      "space": "Kitchen B",
+      "startMs": 1796488200000,
+      "endMs": 1796533200000,
+      "color": "#3498DB"
+    }
+  },
+  {
+    "time": "2026-12-05T19:22:13.497349+00:00",
+    "type": "removed",
+    "description": "Booking removed: Harroz Foods \u2014 Kitchen B (Sat Dec 05 9:00 AM \u2013 Sun Dec 06 12:00 AM)",
+    "event": {
+      "title": "Harroz Foods",
+      "space": "Kitchen B",
+      "startMs": 1796479200000,
+      "endMs": 1796533200000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-05T06:47:19.216139+00:00",
     "type": "added",
     "description": "Booking added: Harroz Foods \u2014 Kitchen B (Sun Dec 06 9:00 AM \u2013 Sun Dec 06 11:30 PM)",
