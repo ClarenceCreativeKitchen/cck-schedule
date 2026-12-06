@@ -1,40 +1,12 @@
 {
-  "fetchedAt": "2026-12-06T04:59:12.389435+00:00",
-  "windowStart": "2026-12-04T00:00:00-05:00",
+  "fetchedAt": "2026-12-06T05:00:20.266420+00:00",
+  "windowStart": "2026-12-05T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
     "CCK Studio",
     "Kitchen B"
   ],
   "events": [
-    {
-      "title": "Delgato\u2019s Dozens",
-      "space": "Kitchen B",
-      "startMs": 1796389200000,
-      "endMs": 1796392800000,
-      "color": "#3498DB"
-    },
-    {
-      "title": "7 Beanz LLC",
-      "space": "Kitchen B",
-      "startMs": 1796392800000,
-      "endMs": 1796421600000,
-      "color": "#3498DB"
-    },
-    {
-      "title": "hold for Coffee",
-      "space": "Kitchen B",
-      "startMs": 1796421600000,
-      "endMs": 1796428800000,
-      "color": "#3498DB"
-    },
-    {
-      "title": "Tanya\u2019s Banana Bread LLC",
-      "space": "Kitchen B",
-      "startMs": 1796432400000,
-      "endMs": 1796443200000,
-      "color": "#3498DB"
-    },
     {
       "title": "Delgato\u2019s Dozens",
       "space": "Kitchen B",
