@@ -1,26 +1,12 @@
 {
-  "fetchedAt": "2026-12-08T04:59:19.548751+00:00",
-  "windowStart": "2026-12-06T00:00:00-05:00",
+  "fetchedAt": "2026-12-08T05:00:20.540366+00:00",
+  "windowStart": "2026-12-07T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
     "CCK Studio",
     "Kitchen B"
   ],
   "events": [
-    {
-      "title": "Halal Food Hub Canada Inc.",
-      "space": "Kitchen B",
-      "startMs": 1796533200000,
-      "endMs": 1796565600000,
-      "color": "#3498DB"
-    },
-    {
-      "title": "Harroz Foods",
-      "space": "Kitchen B",
-      "startMs": 1796565600000,
-      "endMs": 1796617800000,
-      "color": "#3498DB"
-    },
     {
       "title": "CLEANING",
       "space": "CCK Studio",
@@ -47,6 +33,20 @@
       "space": "Kitchen B",
       "startMs": 1796823000000,
       "endMs": 1796832000000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Delgato\u2019s Dozens",
+      "space": "Kitchen B",
+      "startMs": 1796909400000,
+      "endMs": 1796920200000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "CiANTRAS CATERiNG",
+      "space": "Kitchen B",
+      "startMs": 1796932800000,
+      "endMs": 1796936400000,
       "color": "#3498DB"
     }
   ]
