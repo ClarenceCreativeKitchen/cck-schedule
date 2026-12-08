@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T22:35:14.550659+00:00",
+  "fetchedAt": "2026-12-08T22:36:15.034577+00:00",
   "windowStart": "2026-12-07T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -45,8 +45,8 @@
     {
       "title": "Halal Food Hub Canada Inc.",
       "space": "Kitchen B",
-      "startMs": 1796749200000,
-      "endMs": 1796778000000,
+      "startMs": 1796745600000,
+      "endMs": 1796752800000,
       "color": "#3498DB"
     },
     {
