@@ -1,5 +1,29 @@
 [
   {
+    "time": "2026-12-08T22:29:14.758868+00:00",
+    "type": "added",
+    "description": "Booking added: Halal Food Hub Canada Inc. \u2014 Kitchen B (Mon Dec 07 10:30 AM \u2013 Tue Dec 08 12:00 AM)",
+    "event": {
+      "title": "Halal Food Hub Canada Inc.",
+      "space": "Kitchen B",
+      "startMs": 1796657400000,
+      "endMs": 1796706000000,
+      "color": "#3498DB"
+    }
+  },
+  {
+    "time": "2026-12-08T22:29:14.758868+00:00",
+    "type": "added",
+    "description": "Booking added: Halal Food Hub Canada Inc. \u2014 Kitchen B (Tue Dec 08 12:00 AM \u2013 Tue Dec 08 5:00 AM)",
+    "event": {
+      "title": "Halal Food Hub Canada Inc.",
+      "space": "Kitchen B",
+      "startMs": 1796706000000,
+      "endMs": 1796724000000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-07T15:20:25.993429+00:00",
     "type": "added",
     "description": "Booking added: Halal Food Hub Canada Inc. \u2014 Kitchen B (Mon Dec 07 10:00 AM \u2013 Mon Dec 07 8:30 PM)",
