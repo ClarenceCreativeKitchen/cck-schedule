@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T18:00:26.504136+00:00",
+  "fetchedAt": "2026-12-09T18:01:24.239970+00:00",
   "windowStart": "2026-12-08T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -32,6 +32,13 @@
       "space": "Kitchen A",
       "startMs": 1796986800000,
       "endMs": 1797008400000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Sabor Criollo y mas",
+      "space": "Kitchen A",
+      "startMs": 1797030000000,
+      "endMs": 1797044400000,
       "color": "#A45EBF"
     },
     {

@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-09T18:01:24.239970+00:00",
+    "type": "added",
+    "description": "Booking added: Sabor Criollo y mas (Fri Dec 11 6:00 PM \u2013 Fri Dec 11 10:00 PM)",
+    "event": {
+      "title": "Sabor Criollo y mas",
+      "space": "Kitchen A",
+      "startMs": 1797030000000,
+      "endMs": 1797044400000,
+      "color": "#A45EBF"
+    }
+  },
+  {
     "time": "2026-12-09T14:31:20.926317+00:00",
     "type": "added",
     "description": "Booking added: Natalies Tamales (Wed Dec 09 11:00 AM \u2013 Wed Dec 09 2:00 PM)",
@@ -2384,18 +2396,6 @@
       "space": "Primary Kitchen",
       "startMs": 1785265200000,
       "endMs": 1785272400000,
-      "color": "#A45EBF"
-    }
-  },
-  {
-    "time": "2026-07-26T19:25:11.245567+00:00",
-    "type": "removed",
-    "description": "Booking removed: Vinegars Etc (Sun Jul 26 5:00 PM \u2013 Sun Jul 26 7:00 PM)",
-    "event": {
-      "title": "Vinegars Etc",
-      "space": "Primary Kitchen",
-      "startMs": 1785099600000,
-      "endMs": 1785106800000,
       "color": "#A45EBF"
     }
   }
