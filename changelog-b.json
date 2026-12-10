@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-10T13:57:17.568721+00:00",
+    "type": "removed",
+    "description": "Booking removed: Delgato\u2019s Dozens \u2014 Kitchen B (Fri Dec 11 9:00 AM \u2013 Fri Dec 11 10:30 AM)",
+    "event": {
+      "title": "Delgato\u2019s Dozens",
+      "space": "Kitchen B",
+      "startMs": 1796997600000,
+      "endMs": 1797003000000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-10T05:07:20.309904+00:00",
     "type": "added",
     "description": "Booking added: CiANTRAS CATERiNG \u2014 Kitchen B (Thu Dec 10 3:00 PM \u2013 Thu Dec 10 5:00 PM)",
