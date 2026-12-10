@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T05:06:20.736844+00:00",
+  "fetchedAt": "2026-12-10T05:07:20.309904+00:00",
   "windowStart": "2026-12-09T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -25,7 +25,7 @@
       "title": "CiANTRAS CATERiNG",
       "space": "Kitchen B",
       "startMs": 1796932800000,
-      "endMs": 1796936400000,
+      "endMs": 1796940000000,
       "color": "#3498DB"
     },
     {
