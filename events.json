@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T01:45:20.617707+00:00",
+  "fetchedAt": "2026-12-11T01:46:27.806626+00:00",
   "windowStart": "2026-12-09T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -18,27 +18,6 @@
       "space": "Kitchen A",
       "startMs": 1796832000000,
       "endMs": 1796842800000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "GLCR",
-      "space": "Kitchen A",
-      "startMs": 1796986800000,
-      "endMs": 1797008400000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "7 Beanz LLC",
-      "space": "Kitchen A",
-      "startMs": 1797010200000,
-      "endMs": 1797024600000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "Sabor Criollo y mas",
-      "space": "Kitchen A",
-      "startMs": 1797040800000,
-      "endMs": 1797051600000,
       "color": "#A45EBF"
     },
     {
