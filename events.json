@@ -1,25 +1,11 @@
 {
-  "fetchedAt": "2026-12-11T04:59:12.646049+00:00",
-  "windowStart": "2026-12-09T00:00:00-05:00",
+  "fetchedAt": "2026-12-11T05:00:24.600555+00:00",
+  "windowStart": "2026-12-10T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
-    {
-      "title": "GLCR",
-      "space": "Kitchen A",
-      "startMs": 1796814000000,
-      "endMs": 1796828400000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "Natalies Tamales",
-      "space": "Kitchen A",
-      "startMs": 1796832000000,
-      "endMs": 1796842800000,
-      "color": "#A45EBF"
-    },
     {
       "title": "GLCR",
       "space": "Kitchen A",
@@ -81,6 +67,13 @@
       "space": "Kitchen A",
       "startMs": 1797355800000,
       "endMs": 1797370200000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "GLCR",
+      "space": "Kitchen A",
+      "startMs": 1797418800000,
+      "endMs": 1797433200000,
       "color": "#A45EBF"
     }
   ]
