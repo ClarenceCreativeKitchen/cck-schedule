@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T21:25:15.696610+00:00",
+  "fetchedAt": "2026-12-13T21:26:17.938083+00:00",
   "windowStart": "2026-12-12T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -67,6 +67,13 @@
       "space": "Kitchen A",
       "startMs": 1797418800000,
       "endMs": 1797433200000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Flame N Spice",
+      "space": "Kitchen A",
+      "startMs": 1797438600000,
+      "endMs": 1797483600000,
       "color": "#A45EBF"
     },
     {

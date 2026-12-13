@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-13T21:26:17.938083+00:00",
+    "type": "added",
+    "description": "Booking added: Flame N Spice (Wed Dec 16 11:30 AM \u2013 Thu Dec 17 12:00 AM)",
+    "event": {
+      "title": "Flame N Spice",
+      "space": "Kitchen A",
+      "startMs": 1797438600000,
+      "endMs": 1797483600000,
+      "color": "#A45EBF"
+    }
+  },
+  {
     "time": "2026-12-13T21:18:12.168025+00:00",
     "type": "added",
     "description": "Booking added: Flame N Spice (Tue Dec 15 7:00 PM \u2013 Wed Dec 16 12:00 AM)",
@@ -2384,18 +2396,6 @@
       "space": "Primary Kitchen",
       "startMs": 1785402000000,
       "endMs": 1785427200000,
-      "color": "#A45EBF"
-    }
-  },
-  {
-    "time": "2026-07-29T12:34:20.492054+00:00",
-    "type": "added",
-    "description": "Booking added: Vinegars Etc (Wed Jul 29 10:00 AM \u2013 Wed Jul 29 1:00 PM)",
-    "event": {
-      "title": "Vinegars Etc",
-      "space": "Primary Kitchen",
-      "startMs": 1785333600000,
-      "endMs": 1785344400000,
       "color": "#A45EBF"
     }
   }
