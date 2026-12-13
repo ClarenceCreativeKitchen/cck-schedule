@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T22:47:14.620922+00:00",
+  "fetchedAt": "2026-12-13T22:48:26.077498+00:00",
   "windowStart": "2026-12-12T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -11,20 +11,6 @@
       "space": "Kitchen A",
       "startMs": 1797073200000,
       "endMs": 1797084000000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "GLCR",
-      "space": "Kitchen A",
-      "startMs": 1797159600000,
-      "endMs": 1797181200000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "Chiqi Foods LLC",
-      "space": "Kitchen A",
-      "startMs": 1797184800000,
-      "endMs": 1797199200000,
       "color": "#A45EBF"
     },
     {
