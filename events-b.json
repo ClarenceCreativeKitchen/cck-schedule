@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T18:23:11.034302+00:00",
+  "fetchedAt": "2026-12-13T18:24:11.372172+00:00",
   "windowStart": "2026-12-12T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -7,6 +7,13 @@
     "Kitchen B"
   ],
   "events": [
+    {
+      "title": "Flame N Spice",
+      "space": "Kitchen B",
+      "startMs": 1797184800000,
+      "endMs": 1797188400000,
+      "color": "#3498DB"
+    },
     {
       "title": "CLEANING",
       "space": "CCK Studio",
