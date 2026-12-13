@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-13T21:28:17.368303+00:00",
+    "type": "added",
+    "description": "Booking added: Flame N Spice (Wed Dec 16 12:00 AM \u2013 Wed Dec 16 6:00 AM)",
+    "event": {
+      "title": "Flame N Spice",
+      "space": "Kitchen A",
+      "startMs": 1797397200000,
+      "endMs": 1797418800000,
+      "color": "#A45EBF"
+    }
+  },
+  {
     "time": "2026-12-13T21:26:17.938083+00:00",
     "type": "added",
     "description": "Booking added: Flame N Spice (Wed Dec 16 11:30 AM \u2013 Thu Dec 17 12:00 AM)",
@@ -2383,18 +2395,6 @@
       "title": "Sabor Criollo y mas",
       "space": "Primary Kitchen",
       "startMs": 1785405600000,
-      "endMs": 1785427200000,
-      "color": "#A45EBF"
-    }
-  },
-  {
-    "time": "2026-07-29T13:59:11.910380+00:00",
-    "type": "removed",
-    "description": "Booking removed: Sabor Criollo y mas (Thu Jul 30 5:00 AM \u2013 Thu Jul 30 12:00 PM)",
-    "event": {
-      "title": "Sabor Criollo y mas",
-      "space": "Primary Kitchen",
-      "startMs": 1785402000000,
       "endMs": 1785427200000,
       "color": "#A45EBF"
     }
