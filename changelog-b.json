@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-14T23:06:10.647935+00:00",
+    "type": "added",
+    "description": "Booking added: Board to be Wild LLC \u2014 CCK Studio (Wed Dec 16 6:30 PM \u2013 Wed Dec 16 9:30 PM)",
+    "event": {
+      "title": "Board to be Wild LLC",
+      "space": "CCK Studio",
+      "startMs": 1797463800000,
+      "endMs": 1797474600000,
+      "color": "#FF8F00"
+    }
+  },
+  {
     "time": "2026-12-10T13:57:17.568721+00:00",
     "type": "removed",
     "description": "Booking removed: Delgato\u2019s Dozens \u2014 Kitchen B (Fri Dec 11 9:00 AM \u2013 Fri Dec 11 10:30 AM)",
