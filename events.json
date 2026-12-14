@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T18:55:22.304048+00:00",
+  "fetchedAt": "2026-12-14T18:56:33.035715+00:00",
   "windowStart": "2026-12-13T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -109,13 +109,6 @@
       "space": "Kitchen A",
       "startMs": 1797591600000,
       "endMs": 1797613200000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "GLCR",
-      "space": "Kitchen A",
-      "startMs": 1797678000000,
-      "endMs": 1797688800000,
       "color": "#A45EBF"
     }
   ]
