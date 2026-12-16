@@ -1,11 +1,46 @@
 {
-  "fetchedAt": "2026-12-16T18:37:26.216801+00:00",
+  "fetchedAt": "2026-12-16T18:38:19.590538+00:00",
   "windowStart": "2026-12-15T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
+    {
+      "title": "Flame N Spice",
+      "space": "Kitchen A",
+      "startMs": 1797310800000,
+      "endMs": 1797332400000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "GLCR",
+      "space": "Kitchen A",
+      "startMs": 1797332400000,
+      "endMs": 1797354000000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Milk Tearapy",
+      "space": "Kitchen A",
+      "startMs": 1797355800000,
+      "endMs": 1797370200000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Natalies Tamales",
+      "space": "Kitchen A",
+      "startMs": 1797372000000,
+      "endMs": 1797379200000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Flame N Spice",
+      "space": "Kitchen A",
+      "startMs": 1797379200000,
+      "endMs": 1797397200000,
+      "color": "#A45EBF"
+    },
     {
       "title": "Flame N Spice",
       "space": "Kitchen A",
