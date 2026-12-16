@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-16T16:59:12.181287+00:00",
+    "type": "added",
+    "description": "Booking added: Board to be Wild LLC \u2014 CCK Studio (Thu Dec 17 5:30 PM \u2013 Thu Dec 17 9:00 PM)",
+    "event": {
+      "title": "Board to be Wild LLC",
+      "space": "CCK Studio",
+      "startMs": 1797546600000,
+      "endMs": 1797559200000,
+      "color": "#FF8F00"
+    }
+  },
+  {
     "time": "2026-12-14T23:06:10.647935+00:00",
     "type": "added",
     "description": "Booking added: Board to be Wild LLC \u2014 CCK Studio (Wed Dec 16 6:30 PM \u2013 Wed Dec 16 9:30 PM)",
