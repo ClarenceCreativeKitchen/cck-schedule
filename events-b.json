@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T16:29:30.414792+00:00",
+  "fetchedAt": "2026-12-17T16:30:20.866236+00:00",
   "windowStart": "2026-12-16T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -40,6 +40,20 @@
       "space": "Kitchen B",
       "startMs": 1797606000000,
       "endMs": 1797613200000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Olive And Grove WNY Inc.",
+      "space": "CCK Studio",
+      "startMs": 1797694200000,
+      "endMs": 1797708600000,
+      "color": "#FF8F00"
+    },
+    {
+      "title": "Olive & Grove Event",
+      "space": "Kitchen B",
+      "startMs": 1797694200000,
+      "endMs": 1797708600000,
       "color": "#3498DB"
     }
   ]
