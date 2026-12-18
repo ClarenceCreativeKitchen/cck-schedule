@@ -1,26 +1,12 @@
 {
-  "fetchedAt": "2026-12-18T04:59:13.236584+00:00",
-  "windowStart": "2026-12-16T00:00:00-05:00",
+  "fetchedAt": "2026-12-18T05:00:20.003106+00:00",
+  "windowStart": "2026-12-17T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
     "CCK Studio",
     "Kitchen B"
   ],
   "events": [
-    {
-      "title": "Delgato\u2019s Dozens",
-      "space": "Kitchen B",
-      "startMs": 1797429600000,
-      "endMs": 1797438600000,
-      "color": "#3498DB"
-    },
-    {
-      "title": "Board to be Wild LLC",
-      "space": "CCK Studio",
-      "startMs": 1797463800000,
-      "endMs": 1797474600000,
-      "color": "#FF8F00"
-    },
     {
       "title": "Delgato\u2019s Dozens",
       "space": "Kitchen B",
