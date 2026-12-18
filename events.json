@@ -1,11 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T16:14:30.784444+00:00",
+  "fetchedAt": "2026-12-18T16:15:17.059873+00:00",
   "windowStart": "2026-12-17T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
+    {
+      "title": "Flame N Spice",
+      "space": "Kitchen A",
+      "startMs": 1797483600000,
+      "endMs": 1797516000000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Flame N Spice",
+      "space": "Kitchen A",
+      "startMs": 1797525000000,
+      "endMs": 1797570000000,
+      "color": "#A45EBF"
+    },
     {
       "title": "Flame N Spice",
       "space": "Kitchen A",
