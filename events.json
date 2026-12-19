@@ -1,25 +1,11 @@
 {
-  "fetchedAt": "2026-12-19T04:59:10.444590+00:00",
-  "windowStart": "2026-12-17T00:00:00-05:00",
+  "fetchedAt": "2026-12-19T05:00:13.770363+00:00",
+  "windowStart": "2026-12-18T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
-    {
-      "title": "Flame N Spice",
-      "space": "Kitchen A",
-      "startMs": 1797483600000,
-      "endMs": 1797516000000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "Flame N Spice",
-      "space": "Kitchen A",
-      "startMs": 1797525000000,
-      "endMs": 1797570000000,
-      "color": "#A45EBF"
-    },
     {
       "title": "Flame N Spice",
       "space": "Kitchen A",
@@ -81,6 +67,13 @@
       "space": "Kitchen A",
       "startMs": 1798023600000,
       "endMs": 1798038000000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Global Warming Peppers",
+      "space": "Kitchen A",
+      "startMs": 1798124400000,
+      "endMs": 1798153200000,
       "color": "#A45EBF"
     }
   ]
