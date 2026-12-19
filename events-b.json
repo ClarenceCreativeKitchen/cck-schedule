@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:35:30.776804+00:00",
+  "fetchedAt": "2026-12-19T23:36:09.938337+00:00",
   "windowStart": "2026-12-18T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -7,6 +7,13 @@
     "Kitchen B"
   ],
   "events": [
+    {
+      "title": "Natalies Tamales",
+      "space": "Kitchen B",
+      "startMs": 1797606000000,
+      "endMs": 1797613200000,
+      "color": "#3498DB"
+    },
     {
       "title": "Flame N Spice",
       "space": "Kitchen B",
