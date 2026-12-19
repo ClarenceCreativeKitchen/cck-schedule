@@ -1,5 +1,29 @@
 [
   {
+    "time": "2026-12-19T13:24:08.571400+00:00",
+    "type": "added",
+    "description": "Booking added: Olive And Grove WNY Inc. \u2014 CCK Studio (Sat Dec 19 9:30 AM \u2013 Sat Dec 19 2:30 PM)",
+    "event": {
+      "title": "Olive And Grove WNY Inc.",
+      "space": "CCK Studio",
+      "startMs": 1797690600000,
+      "endMs": 1797708600000,
+      "color": "#FF8F00"
+    }
+  },
+  {
+    "time": "2026-12-19T13:24:08.571400+00:00",
+    "type": "removed",
+    "description": "Booking removed: Olive And Grove WNY Inc. \u2014 CCK Studio (Sat Dec 19 10:30 AM \u2013 Sat Dec 19 2:30 PM)",
+    "event": {
+      "title": "Olive And Grove WNY Inc.",
+      "space": "CCK Studio",
+      "startMs": 1797694200000,
+      "endMs": 1797708600000,
+      "color": "#FF8F00"
+    }
+  },
+  {
     "time": "2026-12-16T16:59:12.181287+00:00",
     "type": "added",
     "description": "Booking added: Board to be Wild LLC \u2014 CCK Studio (Thu Dec 17 5:30 PM \u2013 Thu Dec 17 9:00 PM)",
