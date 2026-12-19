@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-19T13:30:14.746365+00:00",
+    "type": "added",
+    "description": "Booking added: Flame N Spice \u2014 Kitchen B (Sat Dec 19 8:30 AM \u2013 Sat Dec 19 10:30 AM)",
+    "event": {
+      "title": "Flame N Spice",
+      "space": "Kitchen B",
+      "startMs": 1797687000000,
+      "endMs": 1797694200000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-19T13:24:08.571400+00:00",
     "type": "added",
     "description": "Booking added: Olive And Grove WNY Inc. \u2014 CCK Studio (Sat Dec 19 9:30 AM \u2013 Sat Dec 19 2:30 PM)",
