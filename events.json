@@ -1,32 +1,11 @@
 {
-  "fetchedAt": "2026-12-20T04:59:12.694859+00:00",
-  "windowStart": "2026-12-18T00:00:00-05:00",
+  "fetchedAt": "2026-12-20T05:00:15.284954+00:00",
+  "windowStart": "2026-12-19T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
-    {
-      "title": "Flame N Spice",
-      "space": "Kitchen A",
-      "startMs": 1797570000000,
-      "endMs": 1797591600000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "GLCR",
-      "space": "Kitchen A",
-      "startMs": 1797591600000,
-      "endMs": 1797613200000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "Flame N Spice",
-      "space": "Kitchen A",
-      "startMs": 1797613200000,
-      "endMs": 1797634800000,
-      "color": "#A45EBF"
-    },
     {
       "title": "GLCR",
       "space": "Kitchen A",
@@ -81,6 +60,13 @@
       "space": "Kitchen A",
       "startMs": 1798124400000,
       "endMs": 1798153200000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "GLCR",
+      "space": "Kitchen A",
+      "startMs": 1798196400000,
+      "endMs": 1798218000000,
       "color": "#A45EBF"
     }
   ]
