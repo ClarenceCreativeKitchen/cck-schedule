@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T20:23:13.455459+00:00",
+  "fetchedAt": "2026-12-21T20:24:15.435518+00:00",
   "windowStart": "2026-12-20T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -34,6 +34,13 @@
       "startMs": 1798034400000,
       "endMs": 1798057800000,
       "color": "#3498DB"
+    },
+    {
+      "title": "Board to be Wild LLC",
+      "space": "CCK Studio",
+      "startMs": 1798063200000,
+      "endMs": 1798077600000,
+      "color": "#FF8F00"
     }
   ]
 }
