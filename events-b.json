@@ -1,26 +1,12 @@
 {
-  "fetchedAt": "2026-12-23T04:59:13.132542+00:00",
-  "windowStart": "2026-12-21T00:00:00-05:00",
+  "fetchedAt": "2026-12-23T05:00:14.502039+00:00",
+  "windowStart": "2026-12-22T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
     "CCK Studio",
     "Kitchen B"
   ],
   "events": [
-    {
-      "title": "CLEANING",
-      "space": "CCK Studio",
-      "startMs": 1797850800000,
-      "endMs": 1797865200000,
-      "color": "#FF8F00"
-    },
-    {
-      "title": "CLEANING",
-      "space": "Kitchen B",
-      "startMs": 1797850800000,
-      "endMs": 1797865200000,
-      "color": "#3498DB"
-    },
     {
       "title": "Delgato\u2019s Dozens",
       "space": "Kitchen B",
