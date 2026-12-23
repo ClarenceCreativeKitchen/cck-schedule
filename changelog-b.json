@@ -1,5 +1,29 @@
 [
   {
+    "time": "2026-12-23T16:33:11.326940+00:00",
+    "type": "added",
+    "description": "Booking added: Delgato\u2019s Dozens \u2014 Kitchen B (Wed Dec 23 9:00 AM \u2013 Wed Dec 23 12:00 PM)",
+    "event": {
+      "title": "Delgato\u2019s Dozens",
+      "space": "Kitchen B",
+      "startMs": 1798034400000,
+      "endMs": 1798045200000,
+      "color": "#3498DB"
+    }
+  },
+  {
+    "time": "2026-12-23T16:33:11.326940+00:00",
+    "type": "removed",
+    "description": "Booking removed: Delgato\u2019s Dozens \u2014 Kitchen B (Wed Dec 23 9:00 AM \u2013 Wed Dec 23 1:00 PM)",
+    "event": {
+      "title": "Delgato\u2019s Dozens",
+      "space": "Kitchen B",
+      "startMs": 1798034400000,
+      "endMs": 1798048800000,
+      "color": "#3498DB"
+    }
+  },
+  {
     "time": "2026-12-22T13:27:11.237253+00:00",
     "type": "added",
     "description": "Booking added: Delgato\u2019s Dozens \u2014 Kitchen B (Wed Dec 23 9:00 AM \u2013 Wed Dec 23 1:00 PM)",
