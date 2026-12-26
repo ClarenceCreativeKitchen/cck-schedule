@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T04:59:12.145968+00:00",
-  "windowStart": "2026-12-24T00:00:00-05:00",
+  "fetchedAt": "2026-12-26T05:00:16.992709+00:00",
+  "windowStart": "2026-12-25T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
     "CCK Studio",
@@ -8,11 +8,32 @@
   ],
   "events": [
     {
-      "title": "Board to be Wild LLC",
+      "title": "CLEANING",
       "space": "CCK Studio",
-      "startMs": 1798117200000,
-      "endMs": 1798142400000,
+      "startMs": 1798455600000,
+      "endMs": 1798470000000,
       "color": "#FF8F00"
+    },
+    {
+      "title": "CLEANING",
+      "space": "Kitchen B",
+      "startMs": 1798455600000,
+      "endMs": 1798470000000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "PNM Foods",
+      "space": "CCK Studio",
+      "startMs": 1798473600000,
+      "endMs": 1798480800000,
+      "color": "#FF8F00"
+    },
+    {
+      "title": "PNM Foods",
+      "space": "Kitchen B",
+      "startMs": 1798473600000,
+      "endMs": 1798480800000,
+      "color": "#3498DB"
     }
   ]
 }

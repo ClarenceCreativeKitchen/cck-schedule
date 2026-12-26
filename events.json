@@ -1,18 +1,11 @@
 {
-  "fetchedAt": "2026-12-26T04:59:11.176619+00:00",
-  "windowStart": "2026-12-24T00:00:00-05:00",
+  "fetchedAt": "2026-12-26T05:00:16.476649+00:00",
+  "windowStart": "2026-12-25T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
-    {
-      "title": "Global Warming Peppers",
-      "space": "Kitchen A",
-      "startMs": 1798124400000,
-      "endMs": 1798153200000,
-      "color": "#A45EBF"
-    },
     {
       "title": "GLCR",
       "space": "Kitchen A",
@@ -53,6 +46,13 @@
       "space": "Kitchen A",
       "startMs": 1798628400000,
       "endMs": 1798642800000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Global Warming Peppers",
+      "space": "Kitchen A",
+      "startMs": 1798736400000,
+      "endMs": 1798754400000,
       "color": "#A45EBF"
     }
   ]
