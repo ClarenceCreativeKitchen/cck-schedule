@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T19:57:12.877907+00:00",
+  "fetchedAt": "2026-12-27T19:58:12.858615+00:00",
   "windowStart": "2026-12-26T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
@@ -26,6 +26,13 @@
       "space": "Kitchen B",
       "startMs": 1798473600000,
       "endMs": 1798480800000,
+      "color": "#3498DB"
+    },
+    {
+      "title": "Natalies Tamales",
+      "space": "Kitchen B",
+      "startMs": 1798560000000,
+      "endMs": 1798574400000,
       "color": "#3498DB"
     }
   ]
