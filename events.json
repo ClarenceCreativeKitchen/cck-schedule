@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T01:34:08.606680+00:00",
+  "fetchedAt": "2026-12-29T01:35:27.548397+00:00",
   "windowStart": "2026-12-27T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -18,13 +18,6 @@
       "space": "Kitchen A",
       "startMs": 1798405200000,
       "endMs": 1798412400000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "CLEANING",
-      "space": "Kitchen A",
-      "startMs": 1798455600000,
-      "endMs": 1798470000000,
       "color": "#A45EBF"
     },
     {
