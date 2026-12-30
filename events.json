@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T21:26:12.555086+00:00",
+  "fetchedAt": "2026-12-30T21:27:10.398386+00:00",
   "windowStart": "2026-12-29T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -25,6 +25,13 @@
       "space": "Kitchen A",
       "startMs": 1798646400000,
       "endMs": 1798653600000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "Michaelas sweet treats",
+      "space": "Kitchen A",
+      "startMs": 1798671600000,
+      "endMs": 1798693200000,
       "color": "#A45EBF"
     },
     {
