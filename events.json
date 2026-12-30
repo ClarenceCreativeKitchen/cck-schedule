@@ -1,18 +1,11 @@
 {
-  "fetchedAt": "2026-12-30T04:59:14.578772+00:00",
-  "windowStart": "2026-12-28T00:00:00-05:00",
+  "fetchedAt": "2026-12-30T05:00:17.223756+00:00",
+  "windowStart": "2026-12-29T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
     "Kitchen A"
   ],
   "events": [
-    {
-      "title": "CLEANING",
-      "space": "Kitchen A",
-      "startMs": 1798455600000,
-      "endMs": 1798470000000,
-      "color": "#A45EBF"
-    },
     {
       "title": "GLCR",
       "space": "Kitchen A",
@@ -60,6 +53,13 @@
       "space": "Kitchen A",
       "startMs": 1798997400000,
       "endMs": 1799026200000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "CLEANING",
+      "space": "Kitchen A",
+      "startMs": 1799060400000,
+      "endMs": 1799074800000,
       "color": "#A45EBF"
     }
   ]
