@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T22:18:09.097438+00:00",
+  "fetchedAt": "2026-12-31T22:19:13.684159+00:00",
   "windowStart": "2026-12-30T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -42,17 +42,17 @@
       "color": "#A45EBF"
     },
     {
-      "title": "7 Beanz LLC",
-      "space": "Kitchen A",
-      "startMs": 1798902000000,
-      "endMs": 1798930800000,
-      "color": "#A45EBF"
-    },
-    {
       "title": "GLCR",
       "space": "Kitchen A",
       "startMs": 1798974000000,
       "endMs": 1798995600000,
+      "color": "#A45EBF"
+    },
+    {
+      "title": "7 Beanz LLC",
+      "space": "Kitchen A",
+      "startMs": 1798997400000,
+      "endMs": 1799026200000,
       "color": "#A45EBF"
     },
     {
