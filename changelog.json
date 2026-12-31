@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-31T07:03:13.949768+00:00",
+    "type": "added",
+    "description": "Booking added: Michaelas sweet treats (Thu Dec 31 12:00 AM \u2013 Thu Dec 31 2:00 AM)",
+    "event": {
+      "title": "Michaelas sweet treats",
+      "space": "Kitchen A",
+      "startMs": 1798693200000,
+      "endMs": 1798700400000,
+      "color": "#A45EBF"
+    }
+  },
+  {
     "time": "2026-12-30T21:27:10.398386+00:00",
     "type": "added",
     "description": "Booking added: Michaelas sweet treats (Wed Dec 30 6:00 PM \u2013 Thu Dec 31 12:00 AM)",
@@ -2384,18 +2396,6 @@
       "space": "Primary Kitchen",
       "startMs": 1785600000000,
       "endMs": 1785607200000,
-      "color": "#A45EBF"
-    }
-  },
-  {
-    "time": "2026-07-30T13:56:16.051744+00:00",
-    "type": "added",
-    "description": "Booking added: Hold Taste of Clarence Prep (Sun Aug 02 12:00 PM \u2013 Sun Aug 02 6:00 PM)",
-    "event": {
-      "title": "Hold Taste of Clarence Prep",
-      "space": "Primary Kitchen",
-      "startMs": 1785686400000,
-      "endMs": 1785708000000,
       "color": "#A45EBF"
     }
   }
