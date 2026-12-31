@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T15:34:10.385958+00:00",
+  "fetchedAt": "2026-12-31T15:35:11.317385+00:00",
   "windowStart": "2026-12-30T00:00:00-05:00",
   "windowDays": 7,
   "spaces": [
@@ -32,13 +32,6 @@
       "space": "Kitchen A",
       "startMs": 1798693200000,
       "endMs": 1798700400000,
-      "color": "#A45EBF"
-    },
-    {
-      "title": "Global Warming Peppers",
-      "space": "Kitchen A",
-      "startMs": 1798736400000,
-      "endMs": 1798754400000,
       "color": "#A45EBF"
     },
     {

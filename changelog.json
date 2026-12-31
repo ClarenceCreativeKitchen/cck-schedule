@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-31T15:35:11.317385+00:00",
+    "type": "removed",
+    "description": "Booking removed: Global Warming Peppers (Thu Dec 31 12:00 PM \u2013 Thu Dec 31 5:00 PM)",
+    "event": {
+      "title": "Global Warming Peppers",
+      "space": "Kitchen A",
+      "startMs": 1798736400000,
+      "endMs": 1798754400000,
+      "color": "#A45EBF"
+    }
+  },
+  {
     "time": "2026-12-31T07:03:13.949768+00:00",
     "type": "added",
     "description": "Booking added: Michaelas sweet treats (Thu Dec 31 12:00 AM \u2013 Thu Dec 31 2:00 AM)",
@@ -2384,18 +2396,6 @@
       "space": "Primary Kitchen",
       "startMs": 1785600000000,
       "endMs": 1785610800000,
-      "color": "#A45EBF"
-    }
-  },
-  {
-    "time": "2026-07-31T19:29:16.152875+00:00",
-    "type": "removed",
-    "description": "Booking removed: Sabor Criollo y mas (Sat Aug 01 12:00 PM \u2013 Sat Aug 01 2:00 PM)",
-    "event": {
-      "title": "Sabor Criollo y mas",
-      "space": "Primary Kitchen",
-      "startMs": 1785600000000,
-      "endMs": 1785607200000,
       "color": "#A45EBF"
     }
   }
