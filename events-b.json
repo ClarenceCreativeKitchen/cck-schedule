@@ -1,19 +1,12 @@
 {
-  "fetchedAt": "2026-12-31T04:59:12.824800+00:00",
-  "windowStart": "2026-12-29T00:00:00-05:00",
+  "fetchedAt": "2026-12-31T05:00:20.778270+00:00",
+  "windowStart": "2026-12-30T00:00:00-05:00",
   "windowDays": 4,
   "spaces": [
     "CCK Studio",
     "Kitchen B"
   ],
   "events": [
-    {
-      "title": "Natalies Tamales",
-      "space": "Kitchen B",
-      "startMs": 1798560000000,
-      "endMs": 1798574400000,
-      "color": "#3498DB"
-    },
     {
       "title": "Delgato\u2019s Dozens",
       "space": "Kitchen B",
@@ -27,6 +20,13 @@
       "startMs": 1798761600000,
       "endMs": 1798770600000,
       "color": "#3498DB"
+    },
+    {
+      "title": "Board to be Wild LLC",
+      "space": "CCK Studio",
+      "startMs": 1798894800000,
+      "endMs": 1798903800000,
+      "color": "#FF8F00"
     }
   ]
 }
